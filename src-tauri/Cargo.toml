@@ -1,0 +1,25 @@
+[package]
+name = "slidecrew"
+version = "1.0.0"
+description = "A Local-First Desktop Presentation Agent"
+authors = ["SlideCrew"]
+edition = "2021"
+
+[lib]
+name = "slidecrew_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+printpdf = { version = "0.7", features = ["embedded_images"] }
+base64 = "0.22"
+image = "0.24"
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
